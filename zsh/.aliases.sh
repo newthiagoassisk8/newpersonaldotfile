@@ -21,7 +21,6 @@ alias lah="ls -lah"
 alias studyspace="cd ~/studySpace/"
 
 
-
 zipRepo() {
     local dir=$1;
     zip -r -FS ./$(basename $dir)-$(date +"%Y.%m.%d.%H%M").zip $dir --exclude 'node_modules' --exclude 'storage/' --exclude 'vendor/'
@@ -544,4 +543,7 @@ studyTime() {
     cd "$DIR" || { echo "Erro: não foi possível acessar $DIR"; return 1; }
     mpg123 -q --loop -1 "$ARQUIVO"
 }
-
+jrun() {
+    javac -d /tmp/java-practice "$1" &&
+        java -cp /tmp/java-practice Main
+}
