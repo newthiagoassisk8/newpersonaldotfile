@@ -19,7 +19,7 @@ alias obs_r='obs --startrecording --minimize-to-tray --profile "Padrão" --scene
 alias gsconnect-cli="/home/$USER/.local/share/gnome-shell/extensions/gsconnect@andyholmes.github.io/service/daemon.js"
 alias lah="ls -lah"
 alias studyspace="cd ~/studySpace/"
-
+alias java_sand_box='cd /home/thiago/studySpace/java/deathNoteOneFilePratice && nvim .'
 
 zipRepo() {
     local dir=$1;
