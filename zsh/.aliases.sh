@@ -543,7 +543,8 @@ studyTime() {
     cd "$DIR" || { echo "Erro: não foi possível acessar $DIR"; return 1; }
     mpg123 -q --loop -1 "$ARQUIVO"
 }
+
 jrun() {
     javac -d /tmp/java-practice "$1" &&
-        java -cp /tmp/java-practice Main
+    java -cp /tmp/java-practice Main "${@:2}"
 }
